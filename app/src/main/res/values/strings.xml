@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">FunPay</string>
+    <string name="brand_wordmark">FUNPAY</string>
+    <string name="brand_tagline">Pay • Send • Enjoy</string>
+    <string name="demo_banner_global">DEMO APP — NO REAL MONEY</string>
+    <string name="demo_banner_tx">SIMULATED TRANSACTION — NO MONEY TRANSFERRED</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_offers">Offers</string>
+    <string name="nav_profile">Profile</string>
+    <string name="splash_loading">Preparing offline demo vault…</string>
+    <string name="privacy_summary">FunPay runs 100% offline on your device. No bank accounts, UPI PINs, OTPs, or real payments are ever requested, stored, or transmitted.</string>
+    <string name="about_summary">FunPay is a free, entertainment-only fictional payment simulator. All balances, credits, coupons, QR codes, and receipts are strictly simulated.</string>
+</resources>

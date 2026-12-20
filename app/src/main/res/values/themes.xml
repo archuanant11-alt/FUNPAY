@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FunPay" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">#FF080611</item>
+        <item name="android:colorBackground">#FF080611</item>
+    </style>
+</resources>

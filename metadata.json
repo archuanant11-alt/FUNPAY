@@ -1,0 +1,6 @@
+{
+  "name": "FunPay",
+  "description": "Entertainment-only fictional payment simulator with a virtual demo wallet, payment animations, offline FUNPAY QR playground, and local Room history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
